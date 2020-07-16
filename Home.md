@@ -35,3 +35,20 @@ Auth --> Dashboard --> Search all info (github + discord) 🔥🔥
                       --> PR changes and github notfis 
                    --> Total shoutouts & leaderboard of top(optional)
 ```
+
+# Features explanation
+
+## Github Assistant
+
+* Users receive notifications for conversations in repositories they watch including:
+
+  - Issues and their comments
+  - Pull Requests and their comments
+  - Comments on any commits
+  - Notifications are also sent for conversations in unwatched repositories when the user is involved including:
+  - @mentions
+    - Issue assignments
+    - Commits the user authors or commits
+    - Any discussion in which the user actively participates
+
+* Help in easily searching through the universal search menu [Github Data Dump]
